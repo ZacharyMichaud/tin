@@ -191,7 +191,7 @@ export function TaskDetailScreen() {
       </div>
 
       {task.notes && (
-        <p className="mb-4 whitespace-pre-wrap px-1 text-sm text-stone-500">{task.notes}</p>
+        <p className="mb-4 select-text whitespace-pre-wrap px-1 text-sm text-stone-500">{task.notes}</p>
       )}
       {cadence && (
         <p className="mb-4 px-1 text-sm text-stone-400">
